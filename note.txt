@@ -1,0 +1,86 @@
+https://firebase.google.com
+
+Click to Go to console > Get started >  Create a new Firebase project 
+Project Name = ES6 Chatroom Project
+Click Continue
+
+
+Enable Gemini in Firebase  = unchecked
+Click Continue
+
+Enable Google Analytics for this project = Uncheck 
+Click Create Project > Continue  > Continue
+
+
+
+----------------------------------------------
+
+
+=> Register An App For Web 
+
+
+  => Config API key for Firebase SDK Code ( Software Development Kit)
+
+    Click "Project overview" > Project settings > General > click "web icon" 
+
+    Register app > App nickname = chatroomapp
+                  Also set up Firebase Hosting for this app = uncheck
+                  click "Register app" > click "Continue to console"
+
+
+----------------------------------------------
+
+=> Get Firebase SDK Code ( Software Development Kit)
+
+  Click "Project overview" > Project settings > General > Your apps > CDN >you can see your app codes
+
+
+  <script type="module">
+    // Import the functions you need from the SDKs you need
+    import { initializeApp } from "https://www.gstatic.com/firebasejs/12.3.0/firebase-app.js";
+    // TODO: Add SDKs for Firebase products that you want to use
+    // https://firebase.google.com/docs/web/setup#available-libraries
+
+    // Your web app's Firebase configuration
+    const firebaseConfig = {
+        apiKey: "AIzaSyDCBuuQJ1uexPP7Y-FNRF3wM4COMlC-j04",
+        authDomain: "typescriptchatroom-e15f6.firebaseapp.com",
+        projectId: "typescriptchatroom-e15f6",
+        storageBucket: "typescriptchatroom-e15f6.firebasestorage.app",
+        messagingSenderId: "736762620370",
+        appId: "1:736762620370:web:40de7408a8a850b8f1800b"
+      };
+
+
+    // Initialize Firebase
+    const app = initializeApp(firebaseConfig);
+  </script>
+
+
+----------------------------------------------
+
+  => Create Database 
+    Build > Firestore Database > Create Database 
+     (i) Select edition > Standard edition > click "Next"
+     (ii) Database ID & location
+            Database ID = (default)
+            Location = asia-southeast1 (Singapore)  > click "Next"
+    (iii) Configure > Start in production mode > click "Create"
+
+
+  => Error for writing (PERMISSION_DENIED)
+    Build > Firestore Database > Rules > allow read, write: if true; > click "Publish"
+  
+
+----------------------------------------------
+
+
+=> Install  Firebase 
+
+   console > project overview > Project Settings 
+
+   - npm install firebase 
+
+
+=> Install DateFns 
+  
